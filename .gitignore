@@ -1,0 +1,10 @@
+ADM1/
+ADM2/
+output/
+bin/
+build/
+__pycache__/
+*.pyc
+*.log
+DATA_SOURCE.txt
+CGAZ.7z

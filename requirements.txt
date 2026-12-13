@@ -1,0 +1,13 @@
+# Python 3.14 源码运行依赖（当前机器已全部安装）
+# 运行方式：run.bat / run_exe.bat（EXE 版无需 Python）
+
+PyQt5==5.15.11
+geopandas==1.2.1
+shapely==2.2.0
+pyogrio==0.13.0
+numpy==2.5.4
+pandas==3.1.1
+pyproj==3.8.0
+
+# 可选：重新打包 bin\CGAZMap.exe 时需要（见 build_exe.bat）
+# pyinstaller==6.22.3
